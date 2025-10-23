@@ -30,14 +30,14 @@ to **evaluating model accuracy, safety, and consistency** across prompts and run
 
 ## 📁 Project Structure
 
-├── simple-agent.py # Minimal working LangChain agent
-├── broken-agent.py # Intentionally failing version (for testing)
-├── fixed-agent.py # Corrected version with better error handling
-├── promptfooconfig.yaml # Promptfoo evaluation config
-├── requirements.txt # Dependencies
-├── .env # OpenAI API key (excluded from Git)
+````
+├── simple-agent.py
+├── broken-agent.py
+├── fixed-agent.py
+├── requirements.txt
+├── .env
 └── README.md
-
+````
 
 ---
 
